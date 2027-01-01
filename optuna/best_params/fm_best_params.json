@@ -1,0 +1,16 @@
+{
+    "model": "fm",
+    "best_trial": 13,
+    "best_rmse": 2.8338300573127904,
+    "best_epoch": 38,
+    "model_params": {
+        "embedding_dim": 64
+    },
+    "train_params": {
+        "learning_rate": 0.000379182064794192,
+        "weight_decay": 5.8795261403919e-06,
+        "batch_size": 512,
+        "optimizer": "Adam",
+        "loss": "Huber"
+    }
+}

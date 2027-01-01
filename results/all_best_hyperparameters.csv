@@ -1,0 +1,18 @@
+Hiperparametre,Linear Regression,Factorization Machine,MLP,Hybrid Attention DCN
+learning_rate,0.001334818447515589,0.000379182064794192,0.0026349082917618994,0.002031280946516554
+weight_decay,1.5181427905640274e-05,5.8795261403919e-06,1.2451604631906234e-05,0.0001710218470906831
+batch_size,256,512,2048,1024
+optimizer,AdamW,Adam,Adam,Adam
+loss,MSE,Huber,Huber,Huber
+embedding_dim,-,64,32,32
+n_layers,-,-,1,4
+hidden_dim_0,-,-,128,32
+dropout,-,-,0.11140575239225624,0.17540761283749226
+activation,-,-,ReLU,ReLU
+batch_norm,-,-,True,True
+hidden_dim_1,-,-,-,512
+hidden_dim_2,-,-,-,128
+hidden_dim_3,-,-,-,64
+attention_dim,-,-,-,16
+num_cross_layers,-,-,-,1
+fusion_dim,-,-,-,128

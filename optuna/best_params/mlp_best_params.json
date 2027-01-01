@@ -1,0 +1,22 @@
+{
+    "model": "mlp",
+    "best_trial": 22,
+    "best_rmse": 2.8750490095756303,
+    "best_epoch": 50,
+    "model_params": {
+        "embedding_dim": 32,
+        "hidden_dims": [
+            128
+        ],
+        "dropout": 0.11140575239225624,
+        "activation": "ReLU",
+        "batch_norm": true
+    },
+    "train_params": {
+        "learning_rate": 0.0026349082917618994,
+        "weight_decay": 1.2451604631906234e-05,
+        "batch_size": 2048,
+        "optimizer": "Adam",
+        "loss": "Huber"
+    }
+}

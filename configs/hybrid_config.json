@@ -1,0 +1,40 @@
+{
+    "model_name": "hybrid",
+    "model_params": {
+        "embedding_dim": 32,
+        "hidden_dims": [
+            32,
+            512,
+            128,
+            64
+        ],
+        "dropout": 0.17540761283749226,
+        "activation": "ReLU",
+        "batch_norm": true,
+        "attention_dim": 16,
+        "num_cross_layers": 1,
+        "fusion_dim": 128
+    },
+    "train_params": {
+        "learning_rate": 0.002031280946516554,
+        "weight_decay": 0.0001710218470906831,
+        "batch_size": 1024,
+        "optimizer": "Adam",
+        "loss": "Huber"
+    },
+    "retrain_params": {
+        "epochs": 120,
+        "patience": 15
+    },
+    "category_sizes": [
+        760,
+        1109,
+        25,
+        28,
+        395,
+        283
+    ],
+    "num_features": 4,
+    "best_epoch": 51,
+    "seed": 42
+}

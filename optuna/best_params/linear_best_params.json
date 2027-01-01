@@ -1,0 +1,14 @@
+{
+    "model": "linear",
+    "best_trial": 5,
+    "best_rmse": 3.562706247411286,
+    "best_epoch": 19,
+    "model_params": {},
+    "train_params": {
+        "learning_rate": 0.001334818447515589,
+        "weight_decay": 1.5181427905640274e-05,
+        "batch_size": 256,
+        "optimizer": "AdamW",
+        "loss": "MSE"
+    }
+}

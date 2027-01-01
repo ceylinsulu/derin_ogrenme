@@ -1,0 +1,28 @@
+{
+    "model": "hybrid",
+    "best_trial": 21,
+    "best_rmse": 2.8600371604699832,
+    "best_epoch": 36,
+    "model_params": {
+        "embedding_dim": 32,
+        "hidden_dims": [
+            32,
+            512,
+            128,
+            64
+        ],
+        "dropout": 0.17540761283749226,
+        "activation": "ReLU",
+        "batch_norm": true,
+        "attention_dim": 16,
+        "num_cross_layers": 1,
+        "fusion_dim": 128
+    },
+    "train_params": {
+        "learning_rate": 0.002031280946516554,
+        "weight_decay": 0.0001710218470906831,
+        "batch_size": 1024,
+        "optimizer": "Adam",
+        "loss": "Huber"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "model_name": "fm",
+    "model_params": {
+        "embedding_dim": 64
+    },
+    "train_params": {
+        "learning_rate": 0.000379182064794192,
+        "weight_decay": 5.8795261403919e-06,
+        "batch_size": 512,
+        "optimizer": "Adam",
+        "loss": "Huber"
+    },
+    "retrain_params": {
+        "epochs": 100,
+        "patience": 12
+    },
+    "category_sizes": [
+        760,
+        1109,
+        25,
+        28,
+        395,
+        283
+    ],
+    "num_features": 4,
+    "best_epoch": 38,
+    "seed": 42
+}
