@@ -13,6 +13,39 @@
 Bu notebook üzerinden model eğitimine gerek kalmadan
 performans sonuçları ve karşılaştırmalar incelenebilir.
 
+## Veri Seti
+
+Bu projede University of Helsinki, Aittokallio Lab tarafından
+geliştirilen Integrated Drug Response Resource (iDRR v1.1)
+veri seti kullanılmıştır.
+
+| Özellik | Değer |
+|---|---:|
+| Gözlem sayısı | 195.313 |
+| Değişken sayısı | 25 |
+| İlaç kimliği | 760 |
+| Hücre hattı | 1.111 |
+| Doku türü | 27 |
+| Dosya boyutu | 44 MB |
+| Hedef değişken | DRS |
+
+### Veri Setine Erişim
+
+- [Veri Setinin Orijinal Kaynağı](https://aittokallio.group/iDRR/)
+- [CSV Dosyasını İndir](https://aittokallio.group/iDRR/download/iDRR_metrics.csv)
+- [Veri Seti Dokümantasyonu](https://aittokallio.group/iDRR/download/README.txt)
+
+### Çalıştırma Talimatları
+
+1. CSV dosyasını yukarıdaki bağlantıdan indirin.
+2. Tam eğitim notebook'unu Google Colab üzerinden açın.
+3. Sol menüdeki Dosyalar bölümüne iDRR_metrics.csv dosyasını yükleyin.
+4. GPU çalışma ortamını etkinleştirin.
+5. Notebook hücrelerini sırasıyla çalıştırın.
+
+Yalnızca sonuçları incelemek için sonuclar.ipynb dosyasını
+kullanabilirsiniz. Bu işlem için veri seti veya GPU gerekmez.
+
 Eğitimde ayrı ayrı gözlenen bir ilaç ve hücre hattı ilk kez eşleştirildiğinde DRS puanını ne kadar doğru tahmin edebiliriz? Bu projede dört PyTorch modeli aynı veri bölünmesinde değerlendirildi.
 
 [Sonuç defteri](notebooks/sonuclar.ipynb) · [Tam eğitim defteri](notebooks/derin_ogrenme.ipynb) · [Test metrikleri](results/final_test_metrics.csv) · [Optuna özeti](results/optimization_summary.csv)
