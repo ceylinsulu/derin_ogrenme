@@ -1,5 +1,18 @@
 # Kanser hücre hatlarında ilaç yanıtı tahmini
 
+## Google Colab
+
+### Tam Proje ve Model Eğitimi
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ceylinsulu/derin_ogrenme/blob/main/notebooks/derin_ogrenme.ipynb)
+
+### Model Sonuçlarının İncelenmesi
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ceylinsulu/derin_ogrenme/blob/main/notebooks/sonuclar.ipynb)
+
+Bu notebook üzerinden model eğitimine gerek kalmadan
+performans sonuçları ve karşılaştırmalar incelenebilir.
+
 Eğitimde ayrı ayrı gözlenen bir ilaç ve hücre hattı ilk kez eşleştirildiğinde DRS puanını ne kadar doğru tahmin edebiliriz? Bu projede dört PyTorch modeli aynı veri bölünmesinde değerlendirildi.
 
 [Sonuç defteri](notebooks/sonuclar.ipynb) · [Tam eğitim defteri](notebooks/derin_ogrenme.ipynb) · [Test metrikleri](results/final_test_metrics.csv) · [Optuna özeti](results/optimization_summary.csv)
