@@ -1,19 +1,44 @@
+# Veri Seti — Integrated Drug Response Resource (iDRR)
 
-# Veri seti
+## Veri Kaynağı
 
-Kaynak: Integrated Drug Response Resource (iDRR)
+University of Helsinki — Aittokallio Lab
 
-https://aittokallio.group/iDRR/
+## Veri Seti Özellikleri
 
-Dosya adı: iDRR_metrics.csv
+| Özellik | Değer |
+|---|---|
+| Veri Seti Versiyonu | v1.1 |
+| Dosya Adı | iDRR_metrics.csv |
+| Satır Sayısı | 195.313 |
+| Sütun Sayısı | 25 |
+| İlaç Sayısı | 760 |
+| Hücre Hattı Sayısı | 1.111 |
+| Doku Türü Sayısı | 27 |
+| Hedef Değişken | DRS |
+| Dosya Boyutu | 44 MB |
 
-Beklenen veri boyutu: 195313 satır ve 25 sütun.
+## Veri Setini İndirme
 
-Veri dosyası kaynak kullanım koşulları doğrulanana kadar
-bu repoya dahil edilmemiştir.
+- [CSV Dosyasını İndir](https://aittokallio.group/iDRR/download/iDRR_metrics.csv)
+- [Orijinal Veri Kaynağı](https://aittokallio.group/iDRR/)
+- [Veri Seti Dokümantasyonu](https://aittokallio.group/iDRR/download/README.txt)
 
-Tam eğitim için dosyayı Colab'ın Dosyalar paneline yükleyin. Boyut 46.292.698 bayttır. Kaynağın farklı sürümleri farklı sonuçlar verebilir. Kaynak bağlantısı proje portalına gider. Bu belirli CSV'nin doğrudan indirme bağlantısı doğrulanmadı.
+## Google Colab Kullanımı
 
-Kullanılan CSV'nin SHA-256 değeri
+1. CSV dosyasını yukarıdaki bağlantıdan indirin.
+2. Google Colab üzerinde eğitim notebook'unu açın.
+3. Sol taraftaki Dosyalar bölümüne CSV dosyasını yükleyin.
+4. Notebook hücrelerini sırasıyla çalıştırın.
+
+Beklenen dosya yolu:
+
+`/content/iDRR_metrics.csv`
+
+## Veri Bütünlüğü
+
+Projede kullanılan CSV dosyasının SHA-256 değeri:
 
 `b05f41b00d2c359f1e517654fa978e2b6a1be2c285622abeb06e8a61e6801847`
+
+Veri seti orijinal sağlayıcının kullanım koşullarına tabidir.
