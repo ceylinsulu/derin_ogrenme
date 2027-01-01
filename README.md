@@ -37,18 +37,15 @@ veri seti kullanılmıştır.
 
 ### Çalıştırma Talimatları
 
-1. CSV dosyasını yukarıdaki bağlantıdan indirin.
-2. Tam eğitim notebook'unu Google Colab üzerinden açın.
-3. Sol menüdeki Dosyalar bölümüne iDRR_metrics.csv dosyasını yükleyin.
-4. GPU çalışma ortamını etkinleştirin.
-5. Notebook hücrelerini sırasıyla çalıştırın.
+1. Open in Colab butonuna tıklayarak eğitim notebook'unu açın.
+2. GPU çalışma ortamını etkinleştirin.
+3. Notebook hücrelerini sırasıyla çalıştırın.
 
-Yalnızca sonuçları incelemek için sonuclar.ipynb dosyasını
-kullanabilirsiniz. Bu işlem için veri seti veya GPU gerekmez.
+Veri seti resmi iDRR kaynağından otomatik olarak indirilmektedir.
+Manuel CSV yükleme veya Google Drive bağlantısı gerekmemektedir.
 
-Eğitimde ayrı ayrı gözlenen bir ilaç ve hücre hattı ilk kez eşleştirildiğinde DRS puanını ne kadar doğru tahmin edebiliriz? Bu projede dört PyTorch modeli aynı veri bölünmesinde değerlendirildi.
-
-[Sonuç defteri](notebooks/sonuclar.ipynb) · [Tam eğitim defteri](notebooks/derin_ogrenme.ipynb) · [Test metrikleri](results/final_test_metrics.csv) · [Optuna özeti](results/optimization_summary.csv)
+Eğitim gerçekleştirmeden sonuçları incelemek için
+sonuclar.ipynb dosyasını kullanabilirsiniz.
 
 ## Test sonuçları
 
