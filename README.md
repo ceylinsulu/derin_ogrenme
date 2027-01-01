@@ -64,7 +64,7 @@ Doğrulama kümesinde en düşük RMSE değerini veren **Factorization Machine**
 
 1. [Google Colab](https://colab.research.google.com/) üzerinden GitHub sekmesini açın. Bu reponun adresini aratın. Alternatif olarak ilgili defteri indirip Colab’a yükleyin.
 2. **Hızlı inceleme** için `notebooks/sonuclar.ipynb` defterini açın ve tüm hücreleri çalıştırın. Defterin içinde kaydedilmiş özet tablolar bulunur. GPU, Drive veya CSV gerekmez.
-3. **Tam deney** için `notebooks/derin_ogrenme.ipynb` defterinde GPU seçin. [Veri açıklamasındaki](data/README.md) CSV dosyasını Colab’ın Dosyalar paneline yükleyin. Oturumda dosya yolu `/content/iDRR_metrics.csv` olmalıdır. Dört mimarinin kodu defterde de bulunur.
+3. **Tam deney** için `notebooks/derin_ogrenme.ipynb` defterinde GPU seçin (Çalışma zamanı → Çalışma zamanı türünü değiştir → GPU). CSV dosyası ilk veri hücresinde resmi iDRR kaynağından otomatik indirilir ve SHA-256 değeri [veri açıklamasındaki](data/README.md) değerle karşılaştırılır. Elle yükleme ve Google Drive bağlantısı gerekmez. Tüm çıktılar oturumdaki `/content/derin_ogrenme` klasörüne yazılır. Dört mimarinin kodu defterde de bulunur.
 4. Tüm hücreleri çalıştırmak ilk eğitimleri, Optuna aramasını ve yeniden eğitimleri başlatır. Bu işlem saatler sürebilir. Son hücre üretilen dosyaları ZIP olarak indirir. Yeni oturuma geçildiğinde yerel dosyalar kaybolabilir.
 
 Deney ortamı NVIDIA L4 ve PyTorch kullandı. [requirements.txt](requirements.txt) özgün ortamın paket sürümlerini belgeler. Colab defteri hazır ortamın GPU uyumlu PyTorch kurulumunu kullanır. Ağırlıklar ve ham veri bu pakete dahil değildir.
