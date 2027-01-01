@@ -26,12 +26,14 @@ University of Helsinki — Aittokallio Lab
 
 ## Google Colab Kullanımı
 
-1. CSV dosyasını yukarıdaki bağlantıdan indirin.
-2. Google Colab üzerinde eğitim notebook'unu açın.
-3. Sol taraftaki Dosyalar bölümüne CSV dosyasını yükleyin.
-4. Notebook hücrelerini sırasıyla çalıştırın.
+Veri seti eğitim notebook'u içerisinde resmi iDRR
+kaynağından otomatik olarak indirilmektedir.
 
-Beklenen dosya yolu:
+- Manuel CSV yükleme gerektirmez.
+- Google Drive bağlantısı gerektirmez.
+- Veri boyutu otomatik olarak kontrol edilir.
+
+Veri setinin otomatik indirildiği dosya yolu:
 
 `/content/iDRR_metrics.csv`
 
